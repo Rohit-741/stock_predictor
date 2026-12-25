@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.ClearView" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <color name="background">#101418</color>
+    <color name="icon_background">#0B6E6E</color>
+</resources>
